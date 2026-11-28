@@ -87,6 +87,8 @@ git revert är säkrast eftersom det skapar en ny commit som ångrar en tidigare
 
 Länk till din pull request (på ditt eget repo):
 
+https://github.com/theronsan/ronnie-m5-dag09-git-grenar/pull/1
+
 ## 6. Reflektion
 
 Vad är det värsta som kan hända om man kör `git push --force` på en gren som andra använder?
