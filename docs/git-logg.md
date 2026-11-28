@@ -93,6 +93,8 @@ https://github.com/theronsan/ronnie-m5-dag09-git-grenar/pull/1
 
 Vad är det värsta som kan hända om man kör `git push --force` på en gren som andra använder?
 
+Det som händer är att jag skriver över den gemensamma historiken med min egna lokala historik. De commits som andra har gjort kommer inte längre att synas i historiken. Arbete kan gå förlorat, och det kan skapa konflikt när andra team-medlemmar sedan ska pusha sina ändringar.
+
 ## Kommentar för Steg 8 i README.md (Varför man aldrig ska committa en .env-fil):
 
 En .env-fil innehåller lösenord och API-nycklar. Eftersom man inte vill dela sina lösenord och nycklar med hela internet ska man aldrig committa en .env-fil.
