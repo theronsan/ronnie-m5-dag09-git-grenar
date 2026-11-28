@@ -77,6 +77,12 @@ Jag valde att Acceptera inkommande ändring, eftersom vi får anta att sommaren 
 
 Vad är skillnaden mellan `git restore`, `git revert` och `git reset`? Vilken är säkrast när ändringen redan är pushad?
 
+git restore raderar ändringar som inte är committade.
+git revert skapar en ny commit som upphäver den tidigare committen. Historiken bevaras.
+git reset flyttar grenen bakåt till den tidigare committen och raderar ändringarna som är gjorda i den nuvarande.
+
+git revert är säkrast eftersom det skapar en ny commit som ångrar en tidigare commit utan att skriva om historiken. Jag skulle alltså kunna ångra att jag gjorde en git revert, och få tillbaka de tidigare ändringarna om jag vill.
+
 ## 5. Pull request
 
 Länk till din pull request (på ditt eget repo):
