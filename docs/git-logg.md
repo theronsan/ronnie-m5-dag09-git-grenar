@@ -30,10 +30,21 @@ nothing to commit, working tree clean
 Klistra in `git log --oneline --graph --all` efter merge:
 
 ```
-(klistra in)
+*   5ffb7e4 (HEAD -> main, origin/main, origin/HEAD) Merge branch 'meny-nyheter'
+|\
+| * 59ca1e2 (meny-nyheter) Lägg till kanelbulle på menyn
+* | 4bdbdb0 Lägg till telefonnummer
+|/
+* d24c40c Gjorde steg 1. Klistrade in loggen i git-logg.md
+* 5a5841d Modul 5 i TypeScript med Vite
+* 3804533 Add files via upload
+* f7a13a4 Add files via upload
+* c9a0075 Initial commit
 ```
 
 Fråga: Vad är skillnaden mellan en _fast-forward_-merge och en merge som skapar en egen merge-commit? Svara med egna ord:
+
+En fast-forward-merge kombinerar inte två separata grenar, medan en merge-commit skapas när två grenar har utvecklats parallellt och när Git slår ihop dom.
 
 ## 3. Konflikten
 
