@@ -90,3 +90,7 @@ Länk till din pull request (på ditt eget repo):
 ## 6. Reflektion
 
 Vad är det värsta som kan hända om man kör `git push --force` på en gren som andra använder?
+
+## Kommentar för Steg 8 i README.md (Varför man aldrig ska committa en .env-fil):
+
+En .env-fil innehåller lösenord och API-nycklar. Eftersom man inte vill dela sina lösenord och nycklar med hela internet ska man aldrig committa en .env-fil.
