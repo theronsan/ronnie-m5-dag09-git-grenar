@@ -51,12 +51,27 @@ En fast-forward-merge kombinerar inte två separata grenar, medan en merge-commi
 Klistra in filen med konfliktmarkörerna, precis som den såg ut innan du löste den:
 
 ```
-(klistra in)
+Vardagar: 07–18
+<<<<<<< HEAD
+Helger: 10–17
+=======
+Helger: 09–18
+>>>>>>> oppettider-sommar
+Röda dagar: stängt
+
 ```
 
 Fråga: Vad betyder `<<<<<<< HEAD`, `=======` och `>>>>>>> grennamn`?
 
+`<<<<<<< HEAD` betyder början på den aktuella versionen i den gren som jag står på.
+
+`=======` är en avgränsare som skiljer de två versionerna åt.
+
+`>>>>>>> grennamn` betyder slutet på den andra versionen (den inkommande versionen som orsakar konflikten).
+
 Hur löste du den, och varför blev det så?
+
+Jag valde att Acceptera inkommande ändring, eftersom vi får anta att sommaren precis har börjat och att det är öppettiderna för sommaren som gäller.
 
 ## 4. Ångra
 
